@@ -1,1 +1,2 @@
-a
+## Service
+Passing messages over topics between publishes and subscribers is useful but it's not a one size fits all communication solution. There are times when a request-response pattern is useful. For these types of interactions, ROS provides what are called services like topic's services allow the passing of messages between nodes. However, unlike topic, a service is not a bus and there are not publishers or subscribers associated with them Instead nodes interacting via services do so on a one to one basis using a request in response messages.
